@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Siemens CT Systems | JM Medicare</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: #102a43; background: #f5f9f9; line-height: 1.6; }
+    a { color: #087e83; }
+    .wrap { width: min(1050px, calc(100% - 32px)); margin: auto; }
+    header { background: white; border-bottom: 1px solid #dce7e9; }
+    .nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+    .brand { color: #102a43; font-size: 1.3rem; font-weight: 750; text-decoration: none; }
+    .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; padding: 50px 0; }
+    .hero img { width: 100%; max-height: 350px; object-fit: contain; background: #e9f6f4; border-radius: 16px; }
+    .eyebrow { color: #087e83; font-size: .8rem; font-weight: 750; letter-spacing: .09em; text-transform: uppercase; }
+    h1 { font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.1; letter-spacing: -.04em; margin: 10px 0; }
+    h2 { margin-bottom: 6px; }
+    p { color: #526b7b; }
+    .parts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 20px 0 40px; }
+    .part { border: 1px solid #dce7e9; border-radius: 14px; padding: 20px; background: white; }
+    .part h3 { margin: 0 0 8px; }
+    .part p { margin: 0 0 14px; }
+    .details { border-top: 1px solid #dce7e9; padding-top: 10px; font-size: .9rem; }
+    .btn { display: inline-block; border-radius: 9px; padding: 11px 16px; background: #087e83; color: white; text-decoration: none; font-weight: 700; }
+    footer { padding: 22px 0; background: #102a43; color: white; }
+    @media (max-width: 650px) { .hero, .parts { grid-template-columns: 1fr; } .hero { padding: 28px 0; } .nav { flex-wrap: wrap; padding: 10px 0; } }
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="index.html">JM Medicare</a><a href="index.html#services">← Back to services</a></div></header>
+  <main class="wrap">
+    <section class="hero">
+      <div><span class="eyebrow">CT equipment &amp; spare parts</span><h1>Siemens Systems</h1><p>Enquire about Siemens CT system boards and spare parts. Share your machine model and part number so we can discuss compatibility and availability.</p><a class="btn" href="index.html#contact">Enquire about parts →</a></div>
+      <img src="ct-1.jpg.jpg" alt="Siemens CT scanner">
+    </section>
+    <section>
+      <h2>Boards and spare parts</h2>
+      <p>Parts categories for enquiries. Availability depends on the exact model and part number.</p>
+      <!-- Edit the model, part number and availability below using your verified stock details. -->
+      <div class="parts">
+        <article class="part"><h3>CT system boards</h3><p>Control and system electronics for compatible CT configurations.</p><div class="details">Model / part number: [Add details]<br>Availability: Enquire</div></article>
+        <article class="part"><h3>Power supply boards</h3><p>Power supply components for matching system configurations.</p><div class="details">Model / part number: [Add details]<br>Availability: Enquire</div></article>
+        <article class="part"><h3>Gantry control boards</h3><p>Gantry electronics for compatible scanner models.</p><div class="details">Model / part number: [Add details]<br>Availability: Enquire</div></article>
+        <article class="part"><h3>Other spare parts</h3><p>Ask about additional components for your Siemens CT system.</p><div class="details">Part description: [Add details]<br>Availability: Enquire</div></article>
+      </div>
+      <a class="btn" href="index.html#contact">Contact JM Medicare →</a>
+    </section>
+  </main>
+  <footer><div class="wrap">© JM Medicare</div></footer>
+</body>
+</html>
