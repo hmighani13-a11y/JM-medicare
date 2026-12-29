@@ -328,12 +328,10 @@
 <figure><a class="gallery-item" href="toshiba-systems.html"><img src="ct-2.jpg.png" alt="View Toshiba CT systems" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="gallery-placeholder" hidden>Photo unavailable</div></a><figcaption><a href="toshiba-systems.html">Toshiba Systems →</a></figcaption></figure>
 <figure><a class="gallery-item" href="canon-systems.html"><img src="ct-3.jpg.jpg" alt="View Canon CT systems" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="gallery-placeholder" hidden>Photo unavailable</div></a><figcaption><a href="canon-systems.html">Canon Systems →</a></figcaption></figure>
     </div>
-    <a class="btn" href="#contact" id="gallery-contact">Enquire about CT machines →</a>
   </dialog>
   <script>
     const ctGallery = document.getElementById("ct-gallery");
     document.querySelectorAll("[data-open-gallery]").forEach(button => button.addEventListener("click", () => ctGallery.showModal()));
-    document.getElementById("gallery-contact").addEventListener("click", () => ctGallery.close());
     ctGallery.addEventListener("click", event => { if (event.target === ctGallery) ctGallery.close(); });
   </script>
 </body>
